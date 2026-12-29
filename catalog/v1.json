@@ -1,0 +1,493 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "races": [
+    {
+      "id": "asan-yisunshin-2026",
+      "name": "2026 이순신 런 페스타",
+      "event_date": "2026-12-13",
+      "region": "충남",
+      "venue": "아산 신정호 국민관광지 야외음악당",
+      "organizer": "(사)이순신백의종군길마라톤",
+      "official_url": "https://yssmarathon.com/event-guide/",
+      "form": "https://yssmarathon.com/apply/",
+      "courses": [
+        {
+          "distance": "6.4K",
+          "fee": 10000
+        }
+      ],
+      "closing_day": "2026-12-02",
+      "reminder_id": 100,
+      "observed": [
+        "ended"
+      ],
+      "checked_at": "2026-12-13T23:12:55.242Z"
+    },
+    {
+      "id": "bucheon-road-2027",
+      "name": "2027 부천국제 10km 로드레이스",
+      "event_date": "2027-03-07",
+      "region": "경기",
+      "venue": "부천시청 집결 · 부천중앙공원~심곡천",
+      "organizer": "부천시체육회 · 한국실업육상연맹 · 경기일보",
+      "official_url": "https://bskrun.co.kr/outline.php",
+      "form": "https://bskrun.co.kr/entryperson.php",
+      "courses": [
+        {
+          "distance": "10K",
+          "option": "10km",
+          "fee": 50000
+        },
+        {
+          "distance": "3.5K",
+          "option": "3.5km",
+          "fee": 40000
+        }
+      ],
+      "closes_at": "2027-01-06T07:00:00Z",
+      "capacity_note": "10,000명 선착순",
+      "reminder_id": 101,
+      "observed": [
+        "open",
+        "open"
+      ],
+      "checked_at": "2026-12-13T23:12:55.242Z"
+    },
+    {
+      "id": "daegu-2027",
+      "name": "2027 대구마라톤",
+      "event_date": "2027-02-28",
+      "region": "대구",
+      "venue": "국채보상운동기념공원",
+      "organizer": "대구광역시 · 대한육상연맹",
+      "official_url": "https://daegumarathon.daegu.go.kr/",
+      "form": "https://daegumarathon.daegu.go.kr/korAply/index.do",
+      "type": "additional",
+      "opens_at": "2026-12-22T01:00:00Z",
+      "closes_at": "2026-12-22T09:00:00Z",
+      "registration_note": "주최 측이 공지한 3차 접수는 12월 22일(화) 10시부터 18시까지였어요. 전 종목이 대상이었고, 결제는 12월 23일 0시부터 12월 24일 23시 59분까지였어요.",
+      "courses": [
+        {
+          "distance": "FULL",
+          "fee": 90000
+        },
+        {
+          "distance": "10K",
+          "fee": 60000
+        },
+        {
+          "distance": "5K",
+          "fee": 30000
+        }
+      ],
+      "reminder_id": 102,
+      "observed": [
+        "closed",
+        "closed",
+        "closed"
+      ],
+      "checked_at": "2026-12-29T03:26:36Z",
+      "previous_windows": [
+        {
+          "type": "additional",
+          "opens_at": "2026-11-30T01:00:00Z",
+          "closes_at": "2026-12-01T14:59:00Z",
+          "observed": [
+            "closed",
+            "closed"
+          ],
+          "checked_at": "2026-12-13T23:12:55.242Z",
+          "note": "2차 접수. 마감된 것을 확인했고 3차 접수 공지로 대체했다. 앱은 이 항목을 읽지 않으며 변경 이력 보존용이다."
+        }
+      ]
+    },
+    {
+      "id": "seoul-mtn-2027",
+      "registration_note": "주최 측에서 공지한 하프·10km·5km 추가 접수의 현재 상태를 확인해요.",
+      "notice_url": "https://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7d9/notices/notice/81fedc15-d1aa-45f7-bc98-c466c4c43773",
+      "name": "2027 머니투데이방송 3·1절 마라톤대회",
+      "event_date": "2027-03-01",
+      "region": "서울",
+      "venue": "뚝섬 한강공원 수변무대",
+      "type": "additional",
+      "official_url": "https://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7d9",
+      "form": "https://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7d9/registration/apply",
+      "kma": "83acaaf1-1e30-411a-ac71-5e909ba1f7d9",
+      "initial_verified_at": "2026-11-27T00:33:00Z",
+      "courses": [
+        {
+          "distance": "HALF",
+          "option": "Half",
+          "fee": 60000
+        },
+        {
+          "distance": "10K",
+          "option": "10km",
+          "fee": 60000
+        },
+        {
+          "distance": "5K",
+          "option": "5km",
+          "fee": 35000
+        }
+      ],
+      "reminder_id": 103,
+      "observed": [
+        "closed",
+        "closed",
+        "closed"
+      ],
+      "checked_at": "2026-12-13T23:12:55.242Z"
+    },
+    {
+      "id": "seoul-nobul-2027",
+      "name": "제11회 산불조심 한국서울마라톤대회",
+      "event_date": "2027-02-28",
+      "region": "서울",
+      "venue": "수서 광평교 운동장 (송파둘레길 족구장)",
+      "organizer": "한국트레일러너연맹",
+      "official_url": "https://nobulrun.com/?csno=BQ1899&link=csno",
+      "form": "https://nobulrun.com/event/entryform.html?formid=event_nclbs097&entryMode=entry",
+      "closing_day": "2027-01-31",
+      "initial_verified_at": "2026-11-29T04:50:00Z",
+      "courses": [
+        {
+          "distance": "FULL",
+          "option": "풀코스",
+          "fee": 60000
+        },
+        {
+          "distance": "HALF",
+          "option": "하프",
+          "fee": 55000
+        },
+        {
+          "distance": "10K",
+          "option": "10km",
+          "fee": 50000
+        },
+        {
+          "distance": "6K",
+          "option": "6km",
+          "fee": 40000
+        }
+      ],
+      "reminder_id": 104,
+      "observed": [
+        "open",
+        "open",
+        "open",
+        "open"
+      ],
+      "checked_at": "2026-12-13T23:12:55.242Z"
+    },
+    {
+      "id": "cheongju-musimcheon-sun-2027",
+      "name": "2027 전마협 청주 무심천 투데이 마라톤대회 (일)",
+      "event_date": "2027-02-21",
+      "region": "충북",
+      "venue": "청주 무심천 롤러스케이트장",
+      "official_url": "https://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc15",
+      "form": "https://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc15/registration/apply",
+      "kma": "b1aef378-cf4a-43b9-b2fd-a2d1ae33bc15",
+      "closing_day": "2026-12-31",
+      "initial_verified_at": "2026-11-29T04:50:00Z",
+      "registration_note": "표시한 참가비는 기본 티셔츠를 선택했을 때의 금액이에요.",
+      "courses": [
+        {
+          "distance": "FULL",
+          "option": "Full",
+          "fee": 55000
+        },
+        {
+          "distance": "HALF",
+          "option": "Half",
+          "fee": 50000
+        },
+        {
+          "distance": "10K",
+          "option": "10km",
+          "fee": 50000
+        },
+        {
+          "distance": "5K",
+          "option": "5km",
+          "fee": 35000
+        }
+      ],
+      "reminder_id": 105,
+      "observed": [
+        "open",
+        "open",
+        "open",
+        "open"
+      ],
+      "checked_at": "2026-12-13T23:12:55.242Z"
+    },
+    {
+      "id": "cheongnamdae-ultra-2027",
+      "name": "제23회 청남대 울트라마라톤대회",
+      "event_date": "2027-04-10",
+      "region": "충북",
+      "venue": "청주 청남대",
+      "organizer": "청남대 울트라마라톤 조직위원회",
+      "official_url": "https://cndu.kr/page/cndu/guideline.php",
+      "form": "https://cndu.kr/page/apply/index.php",
+      "opens_at": "2026-12-31T15:00:00Z",
+      "closing_day": "2027-02-28",
+      "capacity_note": "입금순 900명",
+      "registration_note": "1월 1일 0시부터 접수해요. 입금순 900명 마감이고, 신청 후 5일 안에 입금하지 않으면 자동 취소돼요.",
+      "courses": [
+        {
+          "distance": "100K",
+          "fee": 100000
+        }
+      ],
+      "reminder_id": 106,
+      "observed": [
+        "upcoming"
+      ],
+      "checked_at": "2026-12-29T07:49:08Z"
+    },
+    {
+      "id": "burning-run-2027",
+      "name": "버닝런 2027",
+      "event_date": "2027-04-03",
+      "region": "서울",
+      "venue": "여의도 한강공원 너른들판",
+      "organizer": "비즈한국(일요신문사)",
+      "official_url": "https://www.burningrun.co.kr/",
+      "form": "https://www.burningrun.co.kr/registration",
+      "opens_at": "2027-01-04T01:00:00Z",
+      "registration_note": "주최 측이 공지한 접수 시작은 1월 4일(월) 10시예요.",
+      "courses": [
+        {
+          "distance": "10K",
+          "fee": 50000
+        },
+        {
+          "distance": "7K",
+          "fee": 47500
+        },
+        {
+          "distance": "5K",
+          "fee": 45000
+        }
+      ],
+      "reminder_id": 107,
+      "observed": [
+        "upcoming",
+        "upcoming",
+        "upcoming"
+      ],
+      "checked_at": "2026-12-29T07:49:08Z"
+    },
+    {
+      "id": "ulsan-couple-2027",
+      "name": "제25회 울산커플마라톤대회",
+      "event_date": "2027-04-25",
+      "region": "울산",
+      "venue": "울산대공원 남문광장",
+      "organizer": "경상일보",
+      "official_url": "https://run.ksilbo.co.kr/intro_01.html",
+      "form": "https://run.ksilbo.co.kr/marathon_01.html",
+      "notice_url": "https://run.ksilbo.co.kr/community_01.html?query=view&page=1&table=LimBo&botype=LIS_B03_01&page_num=10&bid=5405",
+      "opens_at": "2027-01-06T01:00:00Z",
+      "registration_note": "1월 6일(수) 10시부터 선착순으로 접수해요. 참가비는 1인 기준이고 혼자서도 참가할 수 있어요.",
+      "courses": [
+        {
+          "distance": "10K",
+          "fee": 25000
+        },
+        {
+          "distance": "5K",
+          "fee": 25000
+        }
+      ],
+      "reminder_id": 108,
+      "observed": [
+        "upcoming",
+        "upcoming"
+      ],
+      "checked_at": "2026-12-29T07:49:08Z"
+    },
+    {
+      "id": "yangcheon-2027",
+      "name": "제16회 양천마라톤대회",
+      "event_date": "2027-04-10",
+      "region": "서울",
+      "venue": "안양천 해마루축구장",
+      "organizer": "(사)한국마라톤연맹",
+      "official_url": "https://ycrun.com/page/guide",
+      "form": "https://ycrun.com/marathon/individual",
+      "opens_at": "2027-01-07T01:00:00Z",
+      "capacity_note": "7,000명 선착순",
+      "registration_note": "알림은 일반접수가 시작되는 1월 7일(목) 10시 기준이에요. 양천구민 우선접수는 1월 5일(화) 10시부터 16시까지 따로 열려요.",
+      "courses": [
+        {
+          "distance": "HALF",
+          "fee": 40000
+        },
+        {
+          "distance": "10K",
+          "fee": 40000
+        },
+        {
+          "distance": "5K",
+          "fee": 20000
+        }
+      ],
+      "reminder_id": 109,
+      "observed": [
+        "upcoming",
+        "upcoming",
+        "upcoming"
+      ],
+      "checked_at": "2026-12-29T07:49:08Z"
+    },
+    {
+      "id": "taehwagang-2027",
+      "name": "제24회 태화강 국제 마라톤대회",
+      "event_date": "2027-03-27",
+      "region": "울산",
+      "venue": "태화강국가정원 야외공연장",
+      "organizer": "울산매일신문사",
+      "official_url": "https://marathon.iusm.co.kr/info/overview",
+      "form": "https://marathon.iusm.co.kr/register/type",
+      "notice_url": "https://marathon.iusm.co.kr/community/notice/28975",
+      "opens_at": "2027-01-11T01:00:00Z",
+      "closes_at": "2027-02-04T09:00:00Z",
+      "registration_note": "1월 11일(월) 10시부터 선착순으로 접수하고, 인원이 차면 일찍 마감돼요.",
+      "courses": [
+        {
+          "distance": "FULL",
+          "fee": 45000
+        },
+        {
+          "distance": "HALF",
+          "fee": 40000
+        },
+        {
+          "distance": "10K",
+          "fee": 40000
+        },
+        {
+          "distance": "5K",
+          "fee": 20000
+        }
+      ],
+      "reminder_id": 110,
+      "observed": [
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming"
+      ],
+      "checked_at": "2026-12-29T07:49:08Z"
+    },
+    {
+      "id": "okgye-heonhwaro-2027",
+      "name": "2027 강릉 옥계헌화로 11k RUN",
+      "event_date": "2027-04-24",
+      "region": "강원",
+      "venue": "강릉 옥계면 금진솔밭길 104-29",
+      "organizer": "강원도민일보",
+      "official_url": "https://www.xn--11k-9o7l940cuub9v9gd5a.com/",
+      "form": "https://www.xn--11k-9o7l940cuub9v9gd5a.com/page/online.php",
+      "opens_at": "2027-01-11T01:00:00Z",
+      "capacity_note": "3,000명 선착순",
+      "registration_note": "1월 11일(월) 10시부터 선착순 3,000명을 접수해요. 2인 커플런도 있어요. 2027년 참가비는 아직 공식 확인 전이에요.",
+      "courses": [
+        {
+          "distance": "11K"
+        }
+      ],
+      "reminder_id": 111,
+      "observed": [
+        "upcoming"
+      ],
+      "checked_at": "2026-12-29T07:49:08Z"
+    },
+    {
+      "id": "seoul-citizen-2027",
+      "name": "제24회 소아암환우돕기 서울시민 마라톤대회",
+      "event_date": "2027-05-16",
+      "region": "서울",
+      "venue": "여의도 한강공원 물빛광장",
+      "organizer": "소아암환우돕기 마라톤 조직위원회",
+      "official_url": "https://soaam.runningdr.co.kr/main",
+      "form": "https://soaam.runningdr.co.kr/marathon/individual",
+      "opens_at": "2027-01-18T01:00:00Z",
+      "closing_day": "2027-02-22",
+      "capacity_note": "3,000명 선착순",
+      "registration_note": "1월 18일(월) 10시부터 선착순 3,000명을 접수해요. 3km는 걷기 종목이에요.",
+      "courses": [
+        {
+          "distance": "HALF",
+          "fee": 70000
+        },
+        {
+          "distance": "10K",
+          "fee": 60000
+        },
+        {
+          "distance": "5K",
+          "fee": 50000
+        },
+        {
+          "distance": "3K",
+          "fee": 40000
+        }
+      ],
+      "reminder_id": 112,
+      "observed": [
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming"
+      ],
+      "checked_at": "2026-12-29T07:49:08Z"
+    },
+    {
+      "id": "saebyeok-gangbyeon-2027",
+      "name": "제24회 희망드림 새벽강변 국제마라톤대회",
+      "event_date": "2027-05-23",
+      "region": "서울",
+      "venue": "여의도 한강공원 물빛광장",
+      "organizer": "(사)한국마라톤협회",
+      "official_url": "https://amarunsb.com/page/guide",
+      "form": "https://amarunsb.com/marathon/individual",
+      "opens_at": "2027-01-25T01:00:00Z",
+      "closes_at": "2027-03-02T07:00:00Z",
+      "capacity_note": "3,000명 선착순",
+      "registration_note": "1월 25일(월) 10시부터 선착순 3,000명을 접수해요. 참가비는 일반 기준이고, 3km는 3~5명 가족런이에요.",
+      "courses": [
+        {
+          "distance": "HALF",
+          "fee": 60000
+        },
+        {
+          "distance": "10K",
+          "fee": 55000
+        },
+        {
+          "distance": "5K",
+          "fee": 45000
+        },
+        {
+          "distance": "3K",
+          "fee": 40000
+        }
+      ],
+      "reminder_id": 113,
+      "observed": [
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming"
+      ],
+      "checked_at": "2026-12-29T07:49:08Z"
+    }
+  ]
+}
